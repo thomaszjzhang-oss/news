@@ -1,6 +1,516 @@
 {
   "snapshots": [
     {
+      "fetch_time": "2026-12-15T00:18:27.315216+00:00",
+      "fetch_time_display": "2026年12月15日 08:18",
+      "time_slot": "morning",
+      "time_slot_label": "早间简报",
+      "total": 50,
+      "china_related_count": 20,
+      "news": [
+        {
+          "title": "China Unveils Major Tax Reform Plan in Move to Spur Consumption",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUk12Uy1kSnB6Z3BPMm1PVnVMbDlKbDRJdnFUZlFrdUxKY21TVHgxV1FEWjM1cWtXNVFKQlNvQ0hLZnpPXzZ6RkFhUVNhcDFkbTJveDdqY0NDS2l0WVNXdGJJVFpZMkZneFIySHY3aXdXT1g0TzF4SkNZQzdibnZQeVRaNXRSbDJ2SEg0cnhrS1ZmcEpDMGVjLTRHOUFpRl91WkpGWkpMMlV0Z21FTVByWDdTTFE?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 23:35:41 GMT",
+          "pub_timestamp": 1797291341,
+          "is_china_related": true
+        },
+        {
+          "title": "Takaichi Shakes Hands With Xi Before Taking Aim at China",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVpzRGlRRVMwbEhBWHNVUVlXVWRpSnZzQS1aS3BiNEFoUXM3eTNRZFBOb3Y5bjl6ZnF3MEJ6X2lhSnNZci1DbjZvZ3BJUGtJcWJjdzdoQk1RTDBCYWdEQ09seGxROEltRGZZRXVCdk8xa3FNUUZKS0J2QldhT1FmRDZzTTE1dXFlZlpDTTdJdDV5U2Q2R3U4TW95dkdRUjY4OEVVMHBlMzBMNWc?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 22:16:21 GMT",
+          "pub_timestamp": 1797286581,
+          "is_china_related": true
+        },
+        {
+          "title": "Earthquake kills 62, injures almost 150 in China's freezing northwest",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2FGaVh3ek1EcTZmOVpJNjYtYW9ORmVNMGEzSVh1YVRXZ1pmc3A4WUk1X1NKX0NvOXFSbUk4WGZZdW5iX0FNd1hibVZUMjNxM1YydGxyMlJneWNMMTdHNm9kNXMwWURUZFlFT0NrcXRQLWhBX3VyMVAwV0MtMjZyWmREZDFNSVdRWUxiRDJFR1o?oc=5",
+          "source": "法新社",
+          "source_key": "AFP",
+          "original_source": "AFP.com",
+          "pub_date": "Mon, 14 Dec 2026 20:49:33 GMT",
+          "pub_timestamp": 1797281373,
+          "is_china_related": true
+        },
+        {
+          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 20:28:00 GMT",
+          "pub_timestamp": 1797280080,
+          "is_china_related": true
+        },
+        {
+          "title": "Trump says US working on deal to send oil to China",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 19:33:59 GMT",
+          "pub_timestamp": 1797276839,
+          "is_china_related": true
+        },
+        {
+          "title": "Trump Says US in Talks to Send Oil to China for Refining",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOekdoZ0s0MVJjNjJoYzd1cF9SeTl3aWhJd1VhQjBXenJCQlhlVTlCaUVOS1VpbjlHU1BMTWkxM1Etbk9abGlLOVB3TGlLTVRTWnNfZmM2cXZMdUVYdlhDNVJ1ckROMkpyT3lUdWx3a3dWaGxGRzV2SmRzZEdFUEh3S2I3S0lwRS1jZTdnNDR2U2FGb1lKcHdLdmxickJERmp3Y0NGaHZCNzNoWWktWEh2aUpjV05zWXhPbHdKd0ZJaw?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 19:31:56 GMT",
+          "pub_timestamp": 1797276716,
+          "is_china_related": true
+        },
+        {
+          "title": "China’s trade surplus is on track for a record year as November exports soar",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmNzaEV3Vjc4c1VONU5xZ0JhdUlpb25PM2JZaUN3c2RqZFhQcmxfa28waVNZNVhvQ0lvQlhOZTJwX00yeVZmenRaUXk5akY2N19TODZlRUdzYnR0TGJ5S0FvMm1uUlpVT1E1WkZQMDJITXQxMmZyY0JQaWdCT29Uc0cxNFFzQzZPNndPZVpoS2JqaFE3REgtbw?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 16:01:57 GMT",
+          "pub_timestamp": 1797264117,
+          "is_china_related": true
+        },
+        {
+          "title": "China Pledges Bigger Fiscal Spending in 2027 to Backstop Growth",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWFIejZkdXNHdUZUdGRMR1B4VUEtSF9FTEJ1R3YxTm1rTjE3UGxHNHJzZnVZQ3dqS25MX21Fc2VUSFdsZ1kxWGFrcGFHZVo0aDhGWHk4MnJXQVk0WENLeUh0TVBVTUQxdXNpeDNMMkJ0c3hueW9UcF9OOVVkMTk1X3RNZ2c4alJFMU1mRHctTk9nSGYzcjNoRFRJN1dkZ1N3bFZhRWp1R2RrbGlRQlcxRm53NVA?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 15:06:20 GMT",
+          "pub_timestamp": 1797260780,
+          "is_china_related": true
+        },
+        {
+          "title": "EU Claims a Win as Xi Admits China Surplus Problem",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY2EzNVJnSWtHZnJaX3BaNVJSN1Z0SGdyd1V0RHo2b0RGT19KUFNDOGFGSlBDaEFTY0ZxczlYX2NYdDdtb3ZtbEtYZC1ZMWo0dXB0SDJzZUVCcjh5RUE2Z2d6MWliSkdzdGZrWm1Fa1lmcDczOGZpbFI0RHExTEM1QkhvZ0hkdWxqQ1lENEJoTFNXRTlQRVVjWmxOTnRJRm50VVBiVEZTVXpsTGRvblFKV05nSzFKVjVZMmtJbg?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 14:00:14 GMT",
+          "pub_timestamp": 1797256814,
+          "is_china_related": true
+        },
+        {
+          "title": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHU1WEJibHdqcGNTSWFzamQ4SW1Nb3pTSnc4QTczWFdkVEl3Xy1FTGVrUE1GbVprSUpFWk9mMHJteVVJa19RUHlVam5UY2Q2TnU4Qy03U3BtczN3V0w4bTdHWTZVWG9NWDYxeUh0SDlGV2o2ZkNwSlpRb0hXSkRDaTB3NzJCdDVJemN2bl81a29Zc1JiWUMyZU5PcVdUUGJVVW02RkRKb0w5WGRWbTdtLXRtZms5M2FVYnEwTGY3dHpEUkxXN2NLbHl2U3pRR3lK?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 12:38:11 GMT",
+          "pub_timestamp": 1797251891,
+          "is_china_related": true
+        },
+        {
+          "title": "China Lifts Sanctions on German Company in ASML Supply Chain",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 10:22:18 GMT",
+          "pub_timestamp": 1797243738,
+          "is_china_related": true
+        },
+        {
+          "title": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Sun, 13 Dec 2026 23:51:00 GMT",
+          "pub_timestamp": 1797205860,
+          "is_china_related": true
+        },
+        {
+          "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUh4YzRjMkt3NXFsdkJKWFJwaGFLT3lfVlZfR2FlbkpNbGhYT0FqaDZVUlRic2Z5bWFlbW9YLVR1Y0x2M3dqcXd2emtJTmFGcWkxaFB3SkFKZFBoY2FvT01vZUJhSjFiWHk2UGNvRnVMb084VEtRZXV0cGViWHh1NUV6UVktTWNIMW5NMjln?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Sun, 13 Dec 2026 17:28:00 GMT",
+          "pub_timestamp": 1797182880,
+          "is_china_related": true
+        },
+        {
+          "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Sun, 13 Dec 2026 17:00:00 GMT",
+          "pub_timestamp": 1797181200,
+          "is_china_related": true
+        },
+        {
+          "title": "Shanghai Party Chief’s Handling of AI Policy Played Role in His Downfall",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFhiVUFnTGc5Y1g0YTBvVTBoUUFJWmZNbHljWnE2cDFSMHNsN2ZkUWxISTVsYk5tdUJ6Uzl0UEVCOEFWYVhSYjZESWRJRlZNUzBHaW1RaHBlT3p0ZFlxanpFTFMxY21XLUZtLWN3NTlXanZicWhnV29HQm9BTnFYRWQ1ZXM0eTh6OERNZ1pNWFQzY2xCU0V4d21kUUhjRUxQV2dxXzc0STZPMjhwR3c?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Sun, 13 Dec 2026 16:52:20 GMT",
+          "pub_timestamp": 1797180740,
+          "is_china_related": true
+        },
+        {
+          "title": "Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Sun, 13 Dec 2026 03:00:00 GMT",
+          "pub_timestamp": 1797130800,
+          "is_china_related": true
+        },
+        {
+          "title": "Research group releases new partial count of deaths in custody in Chinese region of Xinjiang",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVBOWVdGTkpmZjRfeFZoRXRTcEJhTDN6TW1sTG1tcTVfMWVvSDl4aENhMS01anB1OGlCX2R2ekRwNklVWWVPdHN5eWpSbXgxaHJuY2RFZjFXTWlBZWo2M2NkOVZYb2RqQ3hmSVlHMUU5YUVXcFd0SU1nblBONnlqNDJVV2J3NVJqZ0VfakpHdUMyU2lkVkxzOVFCZWQ3bmJWcG16OW1sbkJrR21J?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Sat, 12 Dec 2026 09:10:00 GMT",
+          "pub_timestamp": 1797066600,
+          "is_china_related": true
+        },
+        {
+          "title": "Nvidia chief unveils China safeguards as lawmakers grill him over affair",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTVGX3ZXN1JZdGQ2dzZxb29DYzZhWVFpT3lsRHAwNTU2eDZmTXZJQVFyaGctVHZKY0E3cHJ2SkRnbjB3eWg1cjRTVG90MUlsMXdGbHIxTmJKRFVZaDVhbjdLX0NWMklPVnZxY2FaYVdIRU9henZ4ZkVjUEJSai1BdGttT3JReXd5dEdHakNYWDhlSEtqdzkw?oc=5",
+          "source": "法新社",
+          "source_key": "AFP",
+          "original_source": "AFP.com",
+          "pub_date": "Thu, 10 Dec 2026 23:17:41 GMT",
+          "pub_timestamp": 1796944661,
+          "is_china_related": true
+        },
+        {
+          "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDhkUE5QNDZRQnhyb1ZXYjZSTlBYUVB1UG1DazJVNFRibXdUZEpOa3V1dEV5a05xSFM5MVdYRVh3Qy1IU3F3eUxCbjRDR1NhRzBmc2J2aXNjLUI1OWpOalhrX0lZclBYNkQ5eVhDckZJSndITzd6cjc4Z1lqUEdDUXcxcmxIZE1aUTV2Q3JzVXhfeER3MTh3dHZHSW5hMGs?oc=5",
+          "source": "法新社",
+          "source_key": "AFP",
+          "original_source": "AFP.com",
+          "pub_date": "Thu, 10 Dec 2026 03:22:29 GMT",
+          "pub_timestamp": 1796872949,
+          "is_china_related": true
+        },
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Tue, 08 Dec 2026 21:56:00 GMT",
+          "pub_timestamp": 1796766960,
+          "is_china_related": true
+        },
+        {
+          "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXJmU1RwZjF1V2hHcEhYMnZNRl81eHptd002RlhUWlhFbUFhaDk3TFI4cHp2VjZuOFNON0NfTmFiUkhMTU1oQ2otMVVqSTZLOFRXUXB2QzBSaXNVajlPcXpPMDdCUXZIOU11VF9zbTZEMzN2cWk3Wk5DMjdlSzFsekxjcXJsX2FZTEdudGVsX2JHNHF4dC1UVnhpUU41dnNOeHR5Q2dwVFh5eG5nWXRQc0pYanI0aXFQaXAyZlc1dG0?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Tue, 15 Dec 2026 00:00:00 GMT",
+          "pub_timestamp": 1797292800,
+          "is_china_related": false
+        },
+        {
+          "title": "US states sue to block new federal rule governing prediction markets",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JGOHRkcEZnSVhITGJlQnp0elFWcHdZdzF1NEZVWVdjcHl3NDRicU42YVh6QXhaREhnYXgwRWtCbXozeXM3Z1JUcDllLXplc0VpdW1qUzRZZ2gweEJsdWg5bmQwUnpkelppaFJZZjNjYVVTZzdKSTJkVWk4a0JqSmNubzRCcmg1MnE3YzFBdUZtWTg0WkJRTEd2WDVNbnA5bnJyRHRKN05KV28?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 23:41:16 GMT",
+          "pub_timestamp": 1797291676,
+          "is_china_related": false
+        },
+        {
+          "title": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeTR1ME95LUppSEF3ZUNKcFBoR2lmdW9kNmUyNnAyRzBVYkt6WVhpdkd4YTBTTVJucjVVNWFfR2NhVUZNNVpTYWI5ZHVVdk0zYjI2TWt4VkJTQ0dmNkhqREF1U19jdUlEa21QbnFoOGlPUU0?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Mon, 14 Dec 2026 23:32:41 GMT",
+          "pub_timestamp": 1797291161,
+          "is_china_related": false
+        },
+        {
+          "title": "Birds, rivers to feature on new euro banknotes after makeover",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 23:32:05 GMT",
+          "pub_timestamp": 1797291125,
+          "is_china_related": false
+        },
+        {
+          "title": "Trump signs trade deal with India, says it is worth $500 billion",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 23:27:21 GMT",
+          "pub_timestamp": 1797290841,
+          "is_china_related": false
+        },
+        {
+          "title": "US, Vietnam Reach Trade Deal Cutting Tariffs on American Goods",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWnFJbXNRUDI2Vl9tS0NZQW5rTUNsSnVRYjVicVYycm9VMmx3SjllNDNyZ2lPRXdydEpjcFU4eHIxM0J5OGEyODRmOTJuMXF6bDJULVhuUjl4V1d2S1BJXzNwZENxY0Z1V2MwMkxlNlIwVFd6VUxhMnJmY0tReTJZZHNqd2JKazlveWdsM2xUTncyVkNxc01PLTJzWlZsS2ZoV2J2a3ZfU3Y1VmREMUtVaV9n?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 23:24:06 GMT",
+          "pub_timestamp": 1797290646,
+          "is_china_related": false
+        },
+        {
+          "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 23:24:00 GMT",
+          "pub_timestamp": 1797290640,
+          "is_china_related": false
+        },
+        {
+          "title": "Trump says Turkey made a deal to get rid of Russian S-400s",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 23:21:05 GMT",
+          "pub_timestamp": 1797290465,
+          "is_china_related": false
+        },
+        {
+          "title": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 23:09:15 GMT",
+          "pub_timestamp": 1797289755,
+          "is_china_related": false
+        },
+        {
+          "title": "Congress approves legislation to lift US ban on supersonic airplanes",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2tneGs0QkVHRkNFekp0MkhmNm1oWi1iakpjRHpFYndwRERJTV9BSzlMQzR2TGFhTnZ1Y3g3djAxUWd5Uno3eXYtVV84b1JUS3FSeWZDblk3MmRyRG9qNzRqLWRWU09qRjBvX1U0SFVzWXlERVVnMDRVd1Q1VmVCSnBPc1J5WjVadWluX3Q4VHVNdWtrYmlfRXNudlpDeUViaEFwTkh0OHdITlEwQXVzTWQ2a2wtLTNUNkZmek5maURRZXc?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 23:07:34 GMT",
+          "pub_timestamp": 1797289654,
+          "is_china_related": false
+        },
+        {
+          "title": "Woltemade on target but Juventus lose to Monza in Serie A",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11S0lYenJCYkZEWEZUMXluS3d3aTdReVVfRGxfcmVaTk5yVktHX0tscm1Kai1vY0N2dnZPMWgzNFQ0NFRPTkxDeXhCQTFlUl9QbkRVN3ZlZ3dUUy10WUNCNzlBTjBJZ1pOLXo2LWN6Z3VBbl85RGc?oc=5",
+          "source": "法新社",
+          "source_key": "AFP",
+          "original_source": "AFP.com",
+          "pub_date": "Mon, 14 Dec 2026 23:06:39 GMT",
+          "pub_timestamp": 1797289599,
+          "is_china_related": false
+        },
+        {
+          "title": "Judge dismisses classified leak case against ex-FBI Director James Comey",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 23:05:00 GMT",
+          "pub_timestamp": 1797289500,
+          "is_china_related": false
+        },
+        {
+          "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Firm",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHMtTGszOEpzNjFOQ2tpWm9LSFBHRnlVY2JpNnVXT0RaRkFrdUdUQUZ0MlVSQ1AtWG40RHFuYnlQZXd1dG5pdDFKdUIwVXFrQlVhVUNKVk9SU0xnalFJYXpZVF8ydGRoUl9qd2tORkFxbTZYbndITkNoTzV0XzRCNEpUUTRrelBCNlFhRXpLeDNURnBfcjRPaTBuNkJfeFlpRVZYR3QwN0JQUmdPTElfRS1GNXRkQQ?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 23:02:19 GMT",
+          "pub_timestamp": 1797289339,
+          "is_china_related": false
+        },
+        {
+          "title": "Donors are pulling millions from charitable funds that froze Southern Poverty Law Center gifts",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX3ZIdUFSRk8wMEFPQ191S1IzelJpdjZ3VWJxcGoyaEd1a1A1ZnI3dkNacnZsUXoySlJEV3pXRVBxdzdJVXRZWVRVRWUtUFY2WUNoMGg1MkM5YnF6ZFlvdEN2XzRDTTZYUUdQeWVYWTkyNUIzRVBvZTJpMzRSMmlIajBydXpHTXBvZjFNUVd6ZGNBNWRqNElJYks4MkRXTGRuelE?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 23:01:00 GMT",
+          "pub_timestamp": 1797289260,
+          "is_china_related": false
+        },
+        {
+          "title": "Teen Accused in NYC Subway Beating Death to Be Tried as Adult",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQWcxY3B2aEpXNHdtZ01qTWRBQUxZM1BraWJqbGRXRHg4Mkl5RWdsenh1VFRlZHdwQVVCLVk1VW5oOGtaTmFtMjQyWTJ2X1J0eHNtc0g1N05iMUN4SmJHS3cxUk84dFJ2NWhDdEhOcU94M0FXeEFMY3d0ZXZjdzFfSFBWV1A3ZVVLanRJZmdSOUt3UFhUVjBOZnFQbFl0dnRqTnlwcF9heW41blo4c3FIXzBR?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 22:58:32 GMT",
+          "pub_timestamp": 1797289112,
+          "is_china_related": false
+        },
+        {
+          "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 22:57:00 GMT",
+          "pub_timestamp": 1797289020,
+          "is_china_related": false
+        },
+        {
+          "title": "Opinion | Stranger Things: Trump Edition",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlNFVmhlcUFQTjdEbU9EeTMzUk1FTGFOUks0aThTUU5sMzZMZ0FqSnRTZE9lZGpHaktySHZHNHhIVS15ejdzR08zcDhDNFVwc3gyLV9OMEhiaEJpbzltelZZQmVKd25qb3dzblUzaFNrUFYyZmZ4cDZpN1ZNZkxqNFdLMFZadmttekJv?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Mon, 14 Dec 2026 22:48:00 GMT",
+          "pub_timestamp": 1797288480,
+          "is_china_related": false
+        },
+        {
+          "title": "US and India sign trade deal",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 22:44:15 GMT",
+          "pub_timestamp": 1797288255,
+          "is_china_related": false
+        },
+        {
+          "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 22:43:06 GMT",
+          "pub_timestamp": 1797288186,
+          "is_china_related": false
+        },
+        {
+          "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 22:39:00 GMT",
+          "pub_timestamp": 1797287940,
+          "is_china_related": false
+        },
+        {
+          "title": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdrc1ZNMkNQZWw2UFZNMmQ0VloyOTdZVmIwMFNheVZuR1JzSWFPaXNnOS0ya0dJVjJYd0xnajVMVVVJOVRtTXNJOFdwNXFaY2p5cjRmVWJETUJyTHZkX09QQ05XaEdSR1pTclBvQWxheVBqaW14b3BmOEYzYlJMNkZ2eE9mSXZGc1F3M0RTVWRaWkstMlBvTmdfdDRMUQ?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 22:28:00 GMT",
+          "pub_timestamp": 1797287280,
+          "is_china_related": false
+        },
+        {
+          "title": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 22:27:00 GMT",
+          "pub_timestamp": 1797287220,
+          "is_china_related": false
+        },
+        {
+          "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 22:26:34 GMT",
+          "pub_timestamp": 1797287194,
+          "is_china_related": false
+        },
+        {
+          "title": "US and India Sign Trade Deal But Offer Scant Details on Terms",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMUpOTFF1dERXMjBKTDdwcXN6YjBPa2oxWVpkNEdhczJJRlNkX2puZmlza2xNQW9WZzQ2MEY0U0s5ek5DZ3I0Y3NCNXR6cXJxbjBZR0tQTzBCbDZJY3lYSk1pbXIyWmFaWXB0aUoxb1VMZExNTlFfQUFEWF9wTzVHcGFHLWVOVnZBZFNIMmM0Y3BfR0dRTFhfb2NvWG1Yd3NBQ2o3cTdEUnV3UUxqbEFQT0xB?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 22:24:43 GMT",
+          "pub_timestamp": 1797287083,
+          "is_china_related": false
+        },
+        {
+          "title": "Citadel Securities’ Zhao Urges Mamdani to Address NYC Safety",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnN1VmVJODJKUENpcWc3MmtaUjFiR0FLNXo3MHVIQllkMDg5cm1OMmcwWnVxR21ZVVB5ckljLW8wZ0dLUEFGS2VITU5icy1GMmhzMlVROFIzamhlbUtUS1B2VW5UUk84ZnJTTHM1dlQ2Sk5TbFdRUk9sRlhoOVIwaFJLU1g0MFh5UWN1SVBxaGFDeTgxdU1BVXJkc1JkZTFUdHA1a1lCRE0yZmVvTDI0?oc=5",
+          "source": "彭博社",
+          "source_key": "Bloomberg",
+          "original_source": "Bloomberg.com",
+          "pub_date": "Mon, 14 Dec 2026 22:21:36 GMT",
+          "pub_timestamp": 1797286896,
+          "is_china_related": false
+        },
+        {
+          "title": "Opinion | Let Jensen Huang Win the AI Race",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hczhIN3o5TFdaTUNnX2hPSTQ4OFRxZzFrZzZva3BENkQxRzJOcFBWak9yWkpjZktIb29ibGZURWQxY282THJwOWhOb04wZ3E0cTdwakJOWE4xT0s4Q0RidVd3OUFqRFl0TlNoY0FQRkFyT2JVOEdNUA?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Mon, 14 Dec 2026 22:21:00 GMT",
+          "pub_timestamp": 1797286860,
+          "is_china_related": false
+        },
+        {
+          "title": "Fever will start over with a clean slate after announcing the firing of coach Stephanie White",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkFUUlFaV1RJVzJrcWtxS1dWWnVJalZxc0hDSHdCVThkQkhUcUxfQnlPVjFtX1liRXUxd19hS1BuQnVvN1lqMl92YU9FcVhaeS1kRUVvcHRHeFdGS0l0ZFFfYjF6bUFwQ3JQQmZjWlplNWFuY011NDFQcW0zc2NQM0RGYkEzM0pSOXVEaFR2LU5yNVNPbUgwdEl2RQ?oc=5",
+          "source": "美联社",
+          "source_key": "AP",
+          "original_source": "AP News",
+          "pub_date": "Mon, 14 Dec 2026 22:20:00 GMT",
+          "pub_timestamp": 1797286800,
+          "is_china_related": false
+        },
+        {
+          "title": "Opinion | Jacky Liang, Failing Families and Killer Kids",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZVB0aGs1bjlGQTRFWmszTkRmSV9uSkM3dFBCa21qMERibF9HUm5qY2c4UWtGdFFTZDRXYUdrelZlYnBBYV96U0djR2dFNDQzd3hLVEIycUpSaWNQZk9hMDEzV3g3Y3NBZGktakJPaGxXdUxKR0RBaDdQdjd1UHpXdDNLUWJVZ0Nw?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Mon, 14 Dec 2026 22:20:00 GMT",
+          "pub_timestamp": 1797286800,
+          "is_china_related": false
+        },
+        {
+          "title": "Opinion | U.N. Out of Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPYlgxZVBuSXA4a0lqR1Fkd2kyUlFXSS04Mm5LQy1HMkNnbXNNR2ZhRHBob1E1RUVxd0hHSjR4N1g4V2FJTk9zdFE0b1FxNnFpNGNrb2JTRDN5SVZ4M3FPMzFyMDFqUQ?oc=5",
+          "source": "华尔街日报",
+          "source_key": "WSJ",
+          "original_source": "WSJ",
+          "pub_date": "Mon, 14 Dec 2026 22:18:00 GMT",
+          "pub_timestamp": 1797286680,
+          "is_china_related": false
+        },
+        {
+          "title": "North Korea to revise nuclear buildup plans, names Japan as target",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+          "source": "路透社",
+          "source_key": "Reuters",
+          "original_source": "Reuters",
+          "pub_date": "Mon, 14 Dec 2026 22:16:44 GMT",
+          "pub_timestamp": 1797286604,
+          "is_china_related": false
+        }
+      ]
+    },
+    {
       "fetch_time": "2026-12-14T13:28:21.179685+00:00",
       "fetch_time_display": "2026年12月14日 21:28",
       "time_slot": "evening",
@@ -20408,518 +20918,8 @@
           "is_china_related": false
         }
       ]
-    },
-    {
-      "fetch_time": "2026-11-29T14:56:51.993525+00:00",
-      "fetch_time_display": "2026年11月29日 22:56",
-      "time_slot": "evening",
-      "time_slot_label": "晚间综述",
-      "total": 50,
-      "china_related_count": 37,
-      "news": [
-        {
-          "title": "No Evidence China Orchestrated Jensen Huang’s Affair, Officials Brief Congress",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM1MzT3BJb0JlQ2xzdTJRZi12MllDSlBzS3IwMlZkYVZhV2NuUnpPWGV3LW9lVUg3MTg5QzZ5amhpRTZMeThEYXpLSHc5Q1RJdkh0RVVmMmd0aEQ4OHZIYTBWZ0JiWV9FU2dPbnNjQ1c4LXpfNFZaWmlMckdqWkl1U2Nvb1NoZUdlYVNNQ2xYVHNPc2ZQY05qS0xTd1lUUkowaHdEQUlLVGhJYjdPM01JMFByUDV3QjRhQmJ4aThsSDhSQTIwSUpfMy1UZlE?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 14:18:12 GMT",
-          "pub_timestamp": 1795961892,
-          "is_china_related": true
-        },
-        {
-          "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 13:22:12 GMT",
-          "pub_timestamp": 1795958532,
-          "is_china_related": true
-        },
-        {
-          "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNDlJamlnUE00dkoxamszdTJ4OTJtS1lVOW8tMDBOVlA1Sl91VkVPTG5kSVBqSV9KQTl1aGlYUU5Hb21nNm5ZNGtfNWJOcFpwTzJnSzUxSU9NX3RWN01GVU1HclZMbEYyb3V3Q2dLZmpuMktqLXdBaDNQRjNVRDNkY05nT0s1LWswQ2Q4TTB6XzFjeW92NEk0aXBNY2NGSnVLWnUycDdUVk9qSDlZSi1md3lyNy1tUWhwc3JfSm9TZ2lxUQ?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 09:33:35 GMT",
-          "pub_timestamp": 1795944815,
-          "is_china_related": true
-        },
-        {
-          "title": "China’s Military Conducts Patrols Near Scarborough Shoal",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVlNkNDdMMFRqNUdsUS0xOEJYYVhCenhEYjJ6UF9wQl90VTRuV3pQbkUwcWVZQW5lMTVpUjNlcXpIOWx4WXN6MElGdG95SDNCWUZCM1YzTmxHRUJ5Ykp3aVhlRXRCOWhZcWRCbXhVYjQ3YVFPVExLcllaRGc5TExrVWpvd0VubW9udFhlVHpabXZkdDl6Mmh3bWRxZEQwQnVobTBJRlpsazgyVmM?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 09:32:01 GMT",
-          "pub_timestamp": 1795944721,
-          "is_china_related": true
-        },
-        {
-          "title": "Taiwan Election Results: DPP Wins Deal Setback to Xi’s Unification Ambitions",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52TG5WVWQ4YWJpMHhDTVVHZU9YX095Qk5KUmFaSklDeUhDU25uU3p3aWk5cXU3X0RBU2NrTHU2Si1zM2Z0eWllNXZFSGR6akhNN1JfWENmck56T0h1bk5SdjJOT3FVcjhiLVA1WDhfMTdMZXlWdzgyeGRR?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 08:30:00 GMT",
-          "pub_timestamp": 1795941000,
-          "is_china_related": true
-        },
-        {
-          "title": "Taiwan Votes in Close Local Elections With China Watching",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGo2aFkxSF9NMEJXV01UdldqU2MwSHRWWm44dzJ5NldkMllBRlJGeHFrc3VfMW9kQkphTGUxdFFjQ1NVQzM5QWIycjRmTUdIbk54SkFpamlVMG5xalN2SDZ0SjhsRUREeWpTTktSUEVHYXBDVTd0Yzh0Y3RDUE5wd1VCUUVzUUc5YS1ta2tYWkhCQ080OThzN3Q2dVdIcXVOY2lDeTkwZ1FieW5SZXZUQTBLdw?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 03:34:00 GMT",
-          "pub_timestamp": 1795923240,
-          "is_china_related": true
-        },
-        {
-          "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Sun, 29 Nov 2026 01:53:00 GMT",
-          "pub_timestamp": 1795917180,
-          "is_china_related": true
-        },
-        {
-          "title": "China responds to Taiwan local elections with new call for 'reunification'",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 01:15:00 GMT",
-          "pub_timestamp": 1795914900,
-          "is_china_related": true
-        },
-        {
-          "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMEZMeG4zeE9HMzJHaG4yNnpQYWlwQTJ6VHRmN2RwcnVmRnJkNDczZ0RiZXIyM2tjbTdRakR2aS1MX1ZfLS1PcmJ2UmNDMVFtSDNyNG5ZTFYyXzNtZUdPUHNXWmVybzhyOTJWd1hhTnBNYUlPbll1UnBlQXBQZ0t5NzlWS0pvOEExelRDLVgycHBtNFd3RUhNdktxaTRMUExYSmtSN3JBV0dhc201UjAxejg3OExZUQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sat, 28 Nov 2026 14:13:23 GMT",
-          "pub_timestamp": 1795875203,
-          "is_china_related": true
-        },
-        {
-          "title": "The West Faces an Impossible Choice With China’s Cheap Exports",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzVVcDREMXktRGJVcy1FQ1R3VVRxSVFZX2g5SkdrS0lYNjVRM2FQYmlFbm81c0FMXzRIMEtSNFZzcVRZZHlvT3hBcHBjQ21CM1hYUmJoeGVtYVZ4eFNJSW4temNsdUpzb3k0Q2VPYTdHV2NKZjF1RFV0SnMwNlgydlJrNC1KQndVRFFCN1BTaVI5LUN4RUhMZTZyd0R6a1pHQjBSS3FvTE9SVzJZSXpxa18wTWNNQQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sat, 28 Nov 2026 11:45:01 GMT",
-          "pub_timestamp": 1795866301,
-          "is_china_related": true
-        },
-        {
-          "title": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sat, 28 Nov 2026 08:00:00 GMT",
-          "pub_timestamp": 1795852800,
-          "is_china_related": true
-        },
-        {
-          "title": "China Import Logistics Fell 0.6% in January-October, Xinhua Says",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUDBPYk1GRjZ5QWs1NUo1X0JPVGNtc0o4cEdaSVRWYVc1UHlrXzRHLVZ3aHR2cWg1eVZJSGNENUtRblo4QnBlTlpJVXFyVlZoT3dOcHROcVBtaWJHX1pPbktybXdwcHZEeEhKSGNjWURUU3Bla1VHS282aWc3UWIweXZobzc2Um5sa1Q1d0xMcnNCajBLWlRVSXN4U2pMcnZZcDhrV1hoTTF1cGxha3d6cW1rWQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg",
-          "pub_date": "Sat, 28 Nov 2026 03:01:00 GMT",
-          "pub_timestamp": 1795834860,
-          "is_china_related": true
-        },
-        {
-          "title": "China's premium puffer jacket push meets consumer resistance",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTlExbWltNnJEdUNzdzVrMGN1M29qbkc5d3l4MnVFd01fOXBiZFAwS2dVRHB1NmdHb3FLLWVwOV9BUEpwWndDc2lwdGt5T05HdDYwVC1pRllMMk93cGRyM3ZMSUxHM2owcUFRRjZmVzhVdWp3NEJmbFNoQndxNWhJQmdVYk03SkwtN29vT2dMekY5SjBVNlZibWFtVkkyUHBqdXBNd09WQnJiQnRBQTVLQWNRR1FNUUNvdUd4UQ?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sat, 28 Nov 2026 01:05:00 GMT",
-          "pub_timestamp": 1795827900,
-          "is_china_related": true
-        },
-        {
-          "title": "Ruling party makes gains in Taiwan local elections watched by China",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sat, 28 Nov 2026 00:01:00 GMT",
-          "pub_timestamp": 1795824060,
-          "is_china_related": true
-        },
-        {
-          "title": "Opinion | Treasury Aims at China, Hits American Cancer Patients",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXZNZUdTZ1pJQlVGRS1EcERVOFoyNTlWMmVsOHIxN1ZzMlp3a2ExU0hwVWZJME1OLWEwY3cwSXRuZWdJSGo3LU9GZkUwaklyVVBjSER6QTFMZTJxaUlvXzJ1SnV6Z1p0U0RfNXQwc3Y1bU9BYjlhNTFpWmZIRWJxRnFtVUFydkZRUnNMTXpNYks0SnM?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Fri, 27 Nov 2026 21:46:00 GMT",
-          "pub_timestamp": 1795815960,
-          "is_china_related": true
-        },
-        {
-          "title": "China’s Cabinet Stresses Market Support in Rare Midday Statement",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQak5CQ2hzYk9WT0pEN2JpTjdqdU81V2pWSkxEVmdVcy11NDhqX0RfRngwU3ZXczl6dXFkZXg3aEpPakM2ZTY4QXNJVlpiVEJ2MUs0bUF0MzVJUXd3dWtvWFJna2U2aVhYbTNmM3o1UmZBaGxZRzVCS0JwS1FMYVlUSmltWE1GTkkwdmhxMG5xYi1sNDBDLURIVExoODFYVVhHZkdaa1VyUnFTLTNw?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Fri, 27 Nov 2026 20:58:41 GMT",
-          "pub_timestamp": 1795813121,
-          "is_china_related": true
-        },
-        {
-          "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Fri, 27 Nov 2026 19:18:51 GMT",
-          "pub_timestamp": 1795807131,
-          "is_china_related": true
-        },
-        {
-          "title": "Former government chief of China's Guangxi sentenced to death with reprieve over graft",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbXpEaENJRlIwSHl4dEZuT0pwQTVreDduek1JSVNKVTB4UkJFMDZUZFBtQUYtYVlHYVZSdklGNXNsbU1vWHc3cS02NkFGSnlSa3Z4a0dybGlwWHpXYW9TUGwyLTJjSmFNNDIzOE5iRlRCS3JBYUpFcVhxOUQwR1dNem5EZm15akU4YV9uc21tYUVwa0tXRmRkdmFuZ2FmeGlScEd6MTljM0RrSXhpazNJSVV4WVVJRDhXc1l1RHdyUWZpVEdmQkE?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Fri, 27 Nov 2026 10:01:23 GMT",
-          "pub_timestamp": 1795773683,
-          "is_china_related": true
-        },
-        {
-          "title": "Xi’s Surprise Takedown Removes One of Shanghai’s Biggest Advocates",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVklvaXN2dHNsRFdjNUhnUDJPZEFWNXN2THNSNzJxbGhpcU9PdFQ3bHE4TnI5LXVlWi1RcHM3UDNVdmkycHRBVFFpb240TlVfTmtLRTdkbHlZRk9PQlpCSWtxdDJpN0tDaDM0MXJsMWZrc052d2FSTVgzUGtZaDRvLURELUpnS2c3eWtlUjJwUGJNNFhoblZneVFtemNQN1BwUnFwUDU1OTdjMXV4YXVYRy1LR05ZeHlTLXc?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Fri, 27 Nov 2026 05:41:00 GMT",
-          "pub_timestamp": 1795758060,
-          "is_china_related": true
-        },
-        {
-          "title": "Chinese military tests new Taiwan landing tactics in coastal drills",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHU2ODhzTFRNUi1YM1VpRVZEZlg4MXFpaGxIZU5SZ2xxNVZFTWlFWHlITkJLNXhSendCb3RYckhpQkhqcDRVeDdRdVJWRl9WWnJWYlZvV2tMM1VaalU2SlRQQTRYNVZzc0Y2SVp0WmJKai1kN3NtSEU1MkxLSkhGN0M2TW9JOHFianYwZEtrNTE2NW81aGlLTWRpc18xd2hwUmI1XzdQVGxON0dJREhldE5R?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Fri, 27 Nov 2026 04:36:00 GMT",
-          "pub_timestamp": 1795754160,
-          "is_china_related": true
-        },
-        {
-          "title": "Foreign Funds on Pace for Record Taiwan Stock Exodus in AI Rout",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdThzMzcyOW44dDh5TEFSZTVueXdqQWxOSUUyYmU2NW5lNmNrbnVhQ2pvZGFVc3BKNE5jVkQ2RlZZM3lOV2JOYThIREFiZFlsM1VwQUZNMkQzV2t2NGVmc3FmU0VTMS1PbF9LbUY1NUxPdmkyUFpKWFJZNDlIZWdBY0ZKcU1haUJ2RW5HLTdyQlU3Sl9taTRFT1I2MElfQXItOGNzazZZdUZLY2xPOHYwdnNOVHA?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Fri, 27 Nov 2026 03:53:00 GMT",
-          "pub_timestamp": 1795751580,
-          "is_china_related": true
-        },
-        {
-          "title": "Meet the rising mayoral candidate in Taiwan who’s also sanctioned by China",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0tsMjNfSi1fbVBpV3ZtNmRiYzhNMmZsbUh4dThyNXotSEd6Q0hldlY4bWYyUWdmb055bm83RmF6VFpZYjl5OHh2bnkyNkRmbThDV1lobXY3Qm5NRElfNDRNYXk2Ni1pVDlDZy1zRjdMaFE3c2d4bFh4WkZLMXZWTkRJc2hCci1PMU9vNnVvZjBjREkzRlUtSmx3?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Fri, 27 Nov 2026 02:36:19 GMT",
-          "pub_timestamp": 1795746979,
-          "is_china_related": true
-        },
-        {
-          "title": "China’s Industrial Profits Jump at Fastest Pace in Five Months",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORW1LQW1Dd1dnUGFCSWhIMy1yX09VZklaMGlqa0VDMk5Fc3Y3dW1aY21Xa0xRV2gzc3ZqTjJDY0FxWU5GSXpidkQxbGFpV3Exdk1SOFl3N2VBSlowMGlKdVFUU2d3eS11bnZBTm1FbXJpVGl4U1d0RlRSLXNEY1dFQnNzQWFocWd2NVNpSzFJVjBMa0RIZGJkV05BeWlhQWRzcWxNU2dqVmVsY3FXR2lqZDNvUQ?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Fri, 27 Nov 2026 02:18:00 GMT",
-          "pub_timestamp": 1795745880,
-          "is_china_related": true
-        },
-        {
-          "title": "China and other US trading partners hit back at Trump’s new tariff plans",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWQ3MnMzTlQ5Y2lUTW9RTzloTmp3MmtycjBUbmZUOTExYWNsVmlXX1JmLVJGYUYyRjNHSGV1b2hzLWhWclNBRDRZb2hyQ2UxSE9tYktjUTBKR2VDU2w1YlZlU0xaZ0JSMlQ1ZzhwMEJpSVk5N05XbHhnNi1ESktvTVNGNlZpMkNjX0dUNHdvLWJ2YTVqeDFv?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Thu, 26 Nov 2026 14:13:00 GMT",
-          "pub_timestamp": 1795702380,
-          "is_china_related": true
-        },
-        {
-          "title": "A Game-Changing Move Just Gave America the Edge Over China in AI",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1dvWjR3SFB3M2hyVEtON1huQkRwWGJsX3g3aWZZS3ZpYVpsRjgtR3VfWjQyNGRhSWpRbENpTWVzNGNoNEhZbzBxaU51aE5lb3otbDF4d0JtRm0yak1lX1dtV1k2My1TZlBKbVA5OU9sRjhxZlk1NGVrX1FGcVFoZHdOcVNhMERSZkhaSHlPN2FKcHFVbTZUbm5FUmdtbmc?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Thu, 26 Nov 2026 12:42:00 GMT",
-          "pub_timestamp": 1795696920,
-          "is_china_related": true
-        },
-        {
-          "title": "Lithuania Threatens to Revoke Taiwan Office Status to Fix China Ties",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSmV0OUZsYWliXzBrejBaa0kycDlKRm00S1NwT0xaTF9wQjhlRjJ5M0RGZkQ0eHpKNGUtUU9YQ29WeWtwaENaV0RVRkozZTRqZ1FhQzZGN3ZIeDVacE9rTjdRazY2R2lpeC00QlRYV3VwMEktN1lsX1BuaUwwN3Brb2pRdWhkeldnblY2QW04OFFPZ2dfZHcteWtLeFFQUGE2bmQ0NUxrTnNORDdlSmdtLUtKbmIxbU8wSjJn?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Thu, 26 Nov 2026 12:13:36 GMT",
-          "pub_timestamp": 1795695216,
-          "is_china_related": true
-        },
-        {
-          "title": "China warns of 'necessary measures' after new US tariffs",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sbmE4SVZGWjV3TF80R2JrME51OWVpM3M3dlJheTQ1ZXktVWxNXzl6SGFjVU9rRndTVUtMTjM2ZVE5QWdjRVJuVGE2YnRFMlFYTUN5OEJWa19IdjFMSGFCWnhOWERuMmh5QnBvNHRyelBKeDVQQ210d0NxUjc0Slk?oc=5",
-          "source": "法新社",
-          "source_key": "AFP",
-          "original_source": "AFP.com",
-          "pub_date": "Thu, 26 Nov 2026 10:02:20 GMT",
-          "pub_timestamp": 1795687340,
-          "is_china_related": true
-        },
-        {
-          "title": "What to know about Taiwan’s local elections and why they matter to China",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQkJtZkJkd3k1QWVRN1AyYU9YZUtNWG4wRndpSThLaHVoUUYyLWYySUVRbXlVTFdNVHZZdkFxNkoyOEhJVWJudHI4Y2FzUVA4b1kwclljQi1CVkFuSUxfaDVCSXoxeXF4YklYTXUtckpSWEFkOTdwM18xdjJNWHFHM0dhRHVBXzRsZElucnRjdWRONkJjcGYyeFFsSGE?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Thu, 26 Nov 2026 06:13:31 GMT",
-          "pub_timestamp": 1795673611,
-          "is_china_related": true
-        },
-        {
-          "title": "The Other Nvidia Romance With an Executive at a Company Linked to China",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JKcnNFYk5jM09EUEZXNjdqZ1N6V05CbnNQR1gzd09nUlhzRVpTSlM4ZjM4SG1uVXExci1OWWdCY05oNkpTOVFjbzk5amIyeHNzdHNpejM1THVZNFdYVWw5dGx3MFF6YndNbGVnN0dTbHNuVDdSSlQwVWl4MDRadXVxbkJyV0FnVEhjNDlVN21JRDVKRkpGeQ?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Thu, 26 Nov 2026 02:00:00 GMT",
-          "pub_timestamp": 1795658400,
-          "is_china_related": true
-        },
-        {
-          "title": "US to hike tariffs on China, EU, Brazil and others over subsidized factories",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWJ0MDE3ZEJzV2tVdThRbXdzcGxXN0phLUpNTHAyVWlEQV9JNzVUWlpsRXp6ZHFTNnY1dnpKMHJjNExkUnZxTlRXdzZNTUFOeXhkUTk5XzF0ZW55b1lZcnhJYTkyYUt5N1lvdm5TZ3QyZDh5UkNsVmtHMmhuNm5xcGc3VmVUcV9fellldEtWcTdaYWJpRUlBcm5R?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Wed, 25 Nov 2026 22:06:00 GMT",
-          "pub_timestamp": 1795644360,
-          "is_china_related": true
-        },
-        {
-          "title": "EXCLUSIVE: Alice Huang-linked firms listed $270 million in AI servers in China, records show",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXNKWVJFdGJPenhtYnNFM2VnNnJGdUpjaUlfVDMycE9TWlVUOWJwNVNmU0dyMC1OUF90NzQ1TUZwdDlERUc0RENMRU44MVo2eGhsT1V3MTFpLXh0OTM3cW1hWkNZbGFzc3V5WVdFenoxTE5uZkZoaDNXdW41cmFzVThQZnVNYUR2N3hMcE1EeUQ4cGotR3FVYjJKV0FudldtekoyZUQ3b2NlNTUxWmNfODdPd3RHVlNZM2tsYWpwSFVjZGFY?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Wed, 25 Nov 2026 20:41:21 GMT",
-          "pub_timestamp": 1795639281,
-          "is_china_related": true
-        },
-        {
-          "title": "China launches Shenzhou 24 spacecraft carrying 2 Chinese and 1 Pakistani astronaut",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3M0QnJvdnFlSmxYai1OZWNwd0pYOFVKa2t3UDZhLXZkcXVkcmNOZHU2ZEVCQk1HX0liM2ZVb3piZDFiaE5SSkY2MWdZeFNmOVhTWkM3RDdqSHYySDNkSTNwcExoemNqTWtoLWNQV1VDNXota0w3Ym1FLUZxOXFPZnB3UlllbEJySmhJ?oc=5",
-          "source": "美联社",
-          "source_key": "AP",
-          "original_source": "AP News",
-          "pub_date": "Wed, 25 Nov 2026 17:33:00 GMT",
-          "pub_timestamp": 1795627980,
-          "is_china_related": true
-        },
-        {
-          "title": "Alice Huang Had Ties to China’s Intelligence Network. But Was She Really a Spy?",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sNDVoNV9xcTIyQnZYS3BwSDlwQWFGMFhDelJGWXc3VUNMX0thTjIzNnhRdk1pajB2akpIeU8xQ1NHcWpfNGtXUW9VcHAtdDVJOHh4dzhLT3Fha0hUYmdPTVRKdmlaX1J5YU9XcWtDOWhVZHM1Mmw5Q3RmczFNOTA?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "pub_timestamp": 1795593600,
-          "is_china_related": true
-        },
-        {
-          "title": "EU plans €50 billion tech fund to challenge US and China, FT reports",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUNwSjZLMGhnbjRUT3dCanR4NUNvbFlkOHpleklINGJuU3p4X1dqQlpTZHYtYm85OTBLSlQ2ZjVudXJrQ2xvazBWN3lydjZXOUdzdjJ0amJ0Ulh5X3dXVEszdTM5QTdlMU9PbkszRmd4djFaLWh1M0FxQ1E5NzJQeDY5QTdSN2lvSGJpNUlUTGlSeVJjeGFzX0xpdlFzbS1GNzlfdDZLMTIwY0E?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Wed, 25 Nov 2026 05:19:00 GMT",
-          "pub_timestamp": 1795583940,
-          "is_china_related": true
-        },
-        {
-          "title": "China's Huawei says US conviction 'without legal or factual merit'",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMFA4VGlUdnBIWXZNdHhqSVBiX2VncDA1YnN1emN4N1BHdTVUYWRBdS1fN3FUTHNDWGl0bzgwVTZlbkxlclRMZVNSOXJMcUZuNjVHbktYMVhzeWUyaDFjUVY5QWUtcFRpVkd1Ni1RSC13TWF5ZkV5VVBFd0hHU19tYlFLd3NmYUpnb0RMeTRfSFByUQ?oc=5",
-          "source": "法新社",
-          "source_key": "AFP",
-          "original_source": "AFP.com",
-          "pub_date": "Wed, 25 Nov 2026 03:04:07 GMT",
-          "pub_timestamp": 1795575847,
-          "is_china_related": true
-        },
-        {
-          "title": "China’s Military Ambitions in the Pacific Suffer Setback",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHZ1MU8xU3BwZk9taFprSG1vbWkxUlFDQWttWmpfNUI1QWh0VENpOEpiMmFQNURCamhPbHR0Y1RWQ21KMTBKaVdwdHZWYjJtYTNRYTF1TUFMdlNsNVVpU25RYWJQWWZjcENmTFFZeXpPYjk2QllpVlJWZ25EWjF1ZWNhbkJ4eVB1QldKdWZnX3diMk5jS3lRUUtBNA?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Wed, 25 Nov 2026 02:44:00 GMT",
-          "pub_timestamp": 1795574640,
-          "is_china_related": true
-        },
-        {
-          "title": "The Gap Between China’s Military Spectacle and Battlefield Reality",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUDN4d1ZQZ3BaZzhDMzFUN0xBa2dqbU14SFltZGdfWmR5eTFRSjRHanJoY1NETTNKWkFkVjBYNTlVLVVFcktuWllBSkdoZnJYblRuMEhVMXdvVHM3M3ZsLXV3TTVONVJjMDg4RVRVcm9kZEN2akJVQklxcXA1a1NDM1ZoeGM4ZGxKb2xZWkI1SHp4Y29zNUF5azdwNF9yNjBwZm1kQlRtT1R0QQ?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Tue, 24 Nov 2026 11:55:00 GMT",
-          "pub_timestamp": 1795521300,
-          "is_china_related": true
-        },
-        {
-          "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91TmtrUXNVYTQ0X1BpSy1tVThNam9RbkxlNThiY2M5UVY5QWZ5VmszSUdaUE1MQ0xENjVMLUx2ZGxsc0ZXVWpEb2t5R2pkWlZLTFRxN1NtUDUwTUJ1SVlyYWtHZ05IQks4cmJpUVhB?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 14:31:06 GMT",
-          "pub_timestamp": 1795962666,
-          "is_china_related": false
-        },
-        {
-          "title": "Low Base Price, Pricey Add-Ons: Testing the Slate EV",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0YUY5N2pnQ1RVSFcyUVhMTk1jUnNiNzdBSVEtQS1FUzNYaWVreEVFQlRhWHVIaVRIckhsRHhicm1IeTlrME10cGNjNzNhTTFmbVpqb1BlVTZQXzhBenlQQmtaSXhNQmNkLVZFREx3dXE1a1B5VDhwWXo2dDU2Y0k?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 14:30:43 GMT",
-          "pub_timestamp": 1795962643,
-          "is_china_related": false
-        },
-        {
-          "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 13:47:58 GMT",
-          "pub_timestamp": 1795960078,
-          "is_china_related": false
-        },
-        {
-          "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0tGVGE4al9zeDhXb0F0dTlQZnlPamJodmhybk1VRTJyVGNaWWV5SEU3WEE3TjJPVlFucDNqeTlBdkxVWFZsT0l5dWxqMXZCNlJ3eHZxZzVfV29jSUFydnFwZEVUc05Wdmd0LUpYZDRZc1JjQlkxd2dCWkFaakIwMlFrUnNFNDV5UVNGMWJ3?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 13:31:15 GMT",
-          "pub_timestamp": 1795959075,
-          "is_china_related": false
-        },
-        {
-          "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUpNdHpEaE9qTXk0N2RKa2NUQ3ZabTE3aEZOOEh4S3lLX0wtU2ZtcFQ0RzdPNktleWJfN2VEV1R2NUJWb0ZqZ0wzOWp4WU9XUDhrY2Y3ck5kWU1DRWhqMmhSX1dQOHU1WlJoWDFCakE5N1BraDhwUFpKVHhvSk8wV19RN1V2TTNOblZUOWVUX1RWS0ZNX0ZqeVBITVdxZVg1dHhSQXdWUUVHMXVFTmd3SlFR?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 13:07:17 GMT",
-          "pub_timestamp": 1795957637,
-          "is_china_related": false
-        },
-        {
-          "title": "15 Books We Read This Week",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwQlRFZDlVYVVGZjRPX29xSlBwaUNvVHFpWnRuT3hOb1I3ZVJqMm1JLXdqWE85aVY1cXpBdUZuaHAxUllUY2hGTDVjM2FNbmJsV3Y1LVZpZ1JCekVaeG54ZWYyRXlaRGVlekR1WUVLT1FVeklBcDJ2NWdUX29Ibms?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 12:57:38 GMT",
-          "pub_timestamp": 1795957058,
-          "is_china_related": false
-        },
-        {
-          "title": "Ebola deaths in Congo exceed 6,000, government data show",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaW9LWmRkbXU0N0xYX1JuWkVYVjhpTkliblIwSmZYa0pLWEU3S2w0ektOQlFqVW03bWgyTkxZV1JVeVFLQWhHZ0xTakt0aHRUV1VPY0FhNzFIMm1JLW1hVDhfUTlEOVdwMFIycUpLdEhPLVhoRTBIUEJROXFjWFNjY3pDYlFBbVNiVnV6OERzMTJadjlwR09Vd29pN0lwNWQ3dmF6eWdVcHR4LUxvM0Y1QkhCRHllMnFWSmRHbXZBR2UzQQ?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 12:25:57 GMT",
-          "pub_timestamp": 1795955157,
-          "is_china_related": false
-        },
-        {
-          "title": "Iran's supreme leader orders intelligence ministry overhaul",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 12:22:31 GMT",
-          "pub_timestamp": 1795954951,
-          "is_china_related": false
-        },
-        {
-          "title": "OPEC+ to Keep Output Quotas Flat in First Quarter, Delegates Say",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdEdtT0xObEZ3Qk8zRmU1RmlESHZtdE9xQXI5SXRJaFBVcUtlQ3FqdFJaejVfSnRia0tleHdyZ3ZVdDktY19fZVV4R1ZnYnBWdjBWMUloUmFQMWJ1Z3FkTkszbGVtcnBzWHJZNGw4RGZKSGgwNW5NeGdsUVd2TkNSNWVmLUZoM0dObmN6SnZlMkNiNVdxUnNBOV96T29zUEpJM1lLSVNicjlCU1A5TGNMN0NwOA?oc=5",
-          "source": "彭博社",
-          "source_key": "Bloomberg",
-          "original_source": "Bloomberg.com",
-          "pub_date": "Sun, 29 Nov 2026 12:04:05 GMT",
-          "pub_timestamp": 1795953845,
-          "is_china_related": false
-        },
-        {
-          "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0NwbTFZQ2U2cGc0YlhTWTBDQU9QeERiMDFyRWd3eW9PSTF5Rmc2Z0tNcFF6cjJaYm9ONWJPdHlZYUJ2MEh2WnE2azJibHhfWmF0SDcwdkNJcURJWUs4YXNmZXA3aGdGQTcyOUgtQWNqZkw1Uy1RY1k2Und0Z0NHd25CV05nVXluMzZmRXZTWmFNcHVTZmFrbzFXVldIS1M3dExwcEo1UFhpZWJyWnVzUk9uU0V0eHJ0UGs0?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 12:01:44 GMT",
-          "pub_timestamp": 1795953704,
-          "is_china_related": false
-        },
-        {
-          "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wSkc2bV8xajhDRkNVVnA2SmlvYkxpOTk4Qm5XT0p6eW9lOGIxaVAxeVJuaS01bXh3ZG9XejY2aWZFakwxYTNOYTdaUTRkZmROcC0yQkNIaDN5czg3SlhQc19Oei1XaU1sRWFBa2d3Q3RMQQ?oc=5",
-          "source": "华尔街日报",
-          "source_key": "WSJ",
-          "original_source": "WSJ",
-          "pub_date": "Sun, 29 Nov 2026 12:00:00 GMT",
-          "pub_timestamp": 1795953600,
-          "is_china_related": false
-        },
-        {
-          "title": "Greece faces 'most difficult' migrant influx as 1,700 rescued or arrive near Crete",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E?oc=5",
-          "source": "路透社",
-          "source_key": "Reuters",
-          "original_source": "Reuters",
-          "pub_date": "Sun, 29 Nov 2026 11:59:55 GMT",
-          "pub_timestamp": 1795953595,
-          "is_china_related": false
-        },
-        {
-          "title": "Laimer sidelined as Bayern's injury woes grow",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVkVfaUxFZWRUc1dLRHI3UUkzZG1kUGJkc1R0dDluU2JRaXYzbXd0bEdXOERuWktTbEc5UG5fNnZZS0UzaWlEeGRwZGF5UFZnLUFYTFNmbHRIbjlnb240ZkZET2k2NGZHdkl5VXdYbkhqQQ?oc=5",
-          "source": "法新社",
-          "source_key": "AFP",
-          "original_source": "AFP.com",
-          "pub_date": "Sun, 29 Nov 2026 11:48:34 GMT",
-          "pub_timestamp": 1795952914,
-          "is_china_related": false
-        }
-      ]
     }
   ],
-  "last_update": "2026年12月14日 21:28",
+  "last_update": "2026年12月15日 08:18",
   "total_snapshots": 42
 }
